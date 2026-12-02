@@ -1,0 +1,4 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>appbase updates</title><item><title>26.1203.5</title><sparkle:version>6</sparkle:version><sparkle:shortVersionString>26.1203.5</sparkle:shortVersionString><sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion><description>AppBase 首个公共测试客户端，覆盖 Android 和 Apple Silicon macOS。应用采用 Gradle 和 React，内置站内消息、任务调度、会员、下载、WebView 与多窗口示例。
+
+设置中的“版本与更新”优先处理客户端更新。测试客户端支持校验独立 JS 包并在下次启动启用，启动失败时回到可用资源。</description><enclosure url="https://github.com/wangtianya/apps/releases/download/appbase/test/v26.1203.5/appbase-test-26.1203.5-arm64.dmg" length="169481133" type="application/octet-stream" sparkle:edSignature="aDnBSzIBaCTrf21AM0QybmAbcM/ieh8sPm0E7qNoIOKIM0CXiuwyJXrWOSSuN2PaqPcGgbia4dLkirGgx7ydDQ==" /></item></channel></rss>
